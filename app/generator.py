@@ -40,5 +40,5 @@ def generate(question: str, docs: list[dict]) -> str:
 
 if __name__ == "__main__": 
     from app.retriever import retrieve
-    q = "mấy giờ ăn sáng ?"
+    q = "Is there a swimming pool?"
     print(generate(q, retrieve(q)))
