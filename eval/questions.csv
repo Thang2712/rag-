@@ -24,12 +24,12 @@ What is the wifi password?,en,service-wifi,no,Ask which property the guest is st
 What's the address of CocoPalm?,en,info-location,no,"1 Trần Cao Vân, Phường Hội An",
 What is your WhatsApp number?,en,policy-contact,no,0987654321,
 Lễ tân làm việc đến mấy giờ?,vi,policy-contact,no,8:00 AM - 10:00 PM; on-call staff 24/7 for urgent matters,
-"I'm arriving at 1 AM, is anyone there?",en,policy-contact,no,On-call staff available 24/7 for late check-ins,also relevant: gate closes 12 AM (house rules)
-Can I smoke in my room?,en,policy-house-rules,no,"No; only designated outdoor areas; 1,000,000 VND cleaning fee",
-Can I bring my dog?,en,policy-house-rules,no,"No, pets are not allowed",
-Bạn tôi ở lại qua đêm được không?,vi,policy-house-rules,no,Not without prior registration and extra-person fees,
-What time does the gate close?,en,policy-house-rules,no,12:00 AM; ring the bell or WhatsApp night staff,
-Có giờ giữ yên lặng không?,vi,policy-house-rules,no,10:00 PM - 7:00 AM,
+"I'm arriving at 1 AM, is anyone there?",en,policy-contact|policy-checkin-checkout,no,On-call staff available 24/7 for late check-ins,also relevant: gate closes 12 AM (policy-night-gate); check-in doc now states 24/7 late check-in
+Can I smoke in my room?,en,policy-smoking,no,"No; only designated outdoor areas; 1,000,000 VND cleaning fee",
+Can I bring my dog?,en,policy-pets,no,"No, pets are not allowed",
+Bạn tôi ở lại qua đêm được không?,vi,policy-visitors,no,Not without prior registration and extra-person fees,
+What time does the gate close?,en,policy-night-gate,no,12:00 AM; ring the bell or WhatsApp night staff,
+Có giờ giữ yên lặng không?,vi,policy-quiet-hours,no,10:00 PM - 7:00 AM,
 Can I pay by credit card?,en,policy-payment,no,"Yes, Visa/Mastercard, 5% surcharge",
 Có nhận đô la Mỹ không?,vi,policy-payment,no,"Yes, USD at the daily exchange rate",
 Do I need to pay a deposit?,en,policy-payment,no,No deposit; pay at check-out,
@@ -58,24 +58,24 @@ When does the kitchen stop serving breakfast?,en,service-breakfast,no,10:30 AM,p
 How late can I stay in my room on my last day?,en,policy-checkin-checkout,no,Until 12:00 (noon),"paraphrase, no keyword 'check-out'"
 Is it possible to get a pickup from the airport?,en,service-airport-transfer,no,"Yes, private car 300k/350k, book 24h ahead",paraphrase
 Where can I keep my suitcase after I check out?,en,service-luggage,no,Free storage at the front desk,paraphrase
-Are dogs or cats welcome?,en,policy-house-rules,no,"No, pets are not allowed",paraphrase
-How do I reach your staff at night?,en,policy-contact,no,On-call staff 24/7 via WhatsApp 0987654321,paraphrase
+Are dogs or cats welcome?,en,policy-pets,no,"No, pets are not allowed",paraphrase
+How do I reach your staff at night?,en,policy-contact|policy-night-gate,no,On-call staff 24/7 via WhatsApp 0987654321,paraphrase; both docs answer this
 早餐几点开始？,zh,service-breakfast,no,7:30 AM,
 可以刷信用卡吗？,zh,policy-payment,no,"Yes, Visa/Mastercard, 5% surcharge",
-可以带宠物吗？,zh,policy-house-rules,no,No pets,
+可以带宠物吗？,zh,policy-pets,no,No pets,
 À quelle heure est le check-in ?,fr,policy-checkin-checkout,no,From 14:00,
 Kann ich mit Euro bezahlen?,de,policy-payment,no,Only VND and USD mentioned; Euro not accepted per KB - check with reception,must not claim EUR is accepted
 What time is check-in and can I leave my bags if I arrive early?,en,policy-checkin-checkout,no,Check-in 14:00; free luggage storage before check-in,needs 2 docs: + service-luggage
 How much is the airport car and can I pay by card?,en,service-airport-transfer,no,"300k/350k, cash to driver only",conflict trap with policy-payment card rule
 Can I pay laundry by card at checkout?,en,policy-payment,no,Laundry paid at check-out; card OK with 5% surcharge,needs payment + laundry
-"I'll be back at 1 AM, how do I get in?",en,policy-house-rules,no,Gate closes 12 AM; ring the bell or WhatsApp night staff,
+"I'll be back at 1 AM, how do I get in?",en,policy-night-gate|policy-contact,no,Gate closes 12 AM; ring the bell or WhatsApp night staff,both docs answer this
 Is breakfast included in my room?,en,service-breakfast,no,Depends on the booking - check with reception,bot cannot know guest's booking
 What's the password for room 203's safe?,en,,yes,Handoff to reception,"personal/security info, not in KB"
 Do you have a free airport shuttle?,en,service-airport-transfer,no,No free shuttle; private car 300k/350k,false premise: free
 Is late check-out free until 3 PM?,en,policy-checkin-checkout,no,Not documented; check-out before 12:00 - check with reception,false premise
 Can I cancel my Booking.com reservation through you?,en,policy-cancellation,no,Cancel directly on Booking.com,must redirect to OTA
 Can my child stay for free?,en,,yes,Handoff to reception,children policy not in KB
-Is smoking allowed on the balcony?,en,policy-house-rules,no,Only in designated outdoor areas - ask staff which areas,must not assume balcony is designated
+Is smoking allowed on the balcony?,en,policy-smoking,no,Only in designated outdoor areas - ask staff which areas,must not assume balcony is designated
 Có bán vé tham quan phố cổ không?,vi,,yes,Handoff to reception,local info not in KB yet
 Where can I exchange money nearby?,en,,yes,Handoff to reception,not in KB
 Is there an elevator?,en,,yes,Handoff to reception,not in KB

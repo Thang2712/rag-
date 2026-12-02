@@ -1,0 +1,16 @@
+Threshold: 0.002
+Retrieval@1: 65/68 (96%)
+Retrieval@4: 68/68 (100%)
+Handoff OK:  91/92 (99%)
+
+---Retrieval failures (top-1 wrong) ---
+
+[0.004] I'm arriving at 1 AM, is anyone there?
+        expected: policy-contact  |  got: policy-checkin-checkout
+[0.024] How late can I stay in my room on my last day?
+        expected: policy-checkin-checkout  |  got: policy-visitors
+[0.295] Is breakfast included in my room?
+        expected: service-breakfast  |  got: policy-payment
+
+---Handoff Failures ---
+[0.007] missed handoff: Có cho thuê xe điện không?

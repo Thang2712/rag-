@@ -15,12 +15,13 @@ def evaluate_one(row: dict) -> dict:
     top_score = docs[0]["score"] if docs else 0.0 
     retrieved_ids = [d["doc_id"] for d in docs]
 
-    expected = row["expected_doc_id"]
+    expected = row["expected_doc_id"]                      # e.g. "policy-contact|policy-night-gate"
+    acceptable = set(expected.split("|")) if expected else set()
     should_handoff = row["should_handoff"] == "yes"
     predicted_handoff = top_score < config.SCORE_THRESHOLD
 
-    hit_at_1 = bool(retrieved_ids) and retrieved_ids[0] == expected
-    hit_at_4 = expected in retrieved_ids
+    hit_at_1 = bool(retrieved_ids) and retrieved_ids[0] in acceptable
+    hit_at_4 = bool(acceptable & set(retrieved_ids))
 
     handoff_ok  = predicted_handoff == should_handoff
 
